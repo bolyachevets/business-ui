@@ -5,7 +5,7 @@
 // const { resolve } = createResolver(import.meta.url)
 
 export default defineNuxtConfig({
-  ssr: false,
+  ssr: true,
 
   devtools: { enabled: false },
 
